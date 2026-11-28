@@ -1,0 +1,29 @@
+# Dependencies & build output
+node_modules/
+dist/
+target/
+build/
+
+# Secrets & local config - NEVER commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+application-local*.properties
+application-secret*.properties
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+*.iws
+.DS_Store
+Thumbs.db
+
+# Logs & local DB files
+*.log
+*.mv.db
+*.trace.db
